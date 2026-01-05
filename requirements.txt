@@ -1,0 +1,10 @@
+streamlit
+google-generativeai
+pandas
+plotly
+pillow
+python-dotenv
+sqlalchemy
+bcrypt
+passlib
+pyarrow
